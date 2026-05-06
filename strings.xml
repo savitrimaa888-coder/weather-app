@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">WeatherApp</string>
+
+    <!-- Permission & error messages -->
+    <string name="location_permission_denied">Location permission denied!</string>
+    <string name="could_not_get_location">Could not get location.</string>
+    <string name="failed_to_get_location">Failed to get location</string>
+    <string name="error_parsing_data">Error parsing data!</string>
+    <string name="error_fetching_weather">Error fetching weather!</string>
+
+    <!-- UI labels -->
+    <string name="get_temperature_here">Get temperature here</string>
+    <string name="get_weather">Search Weather</string>
+    <string name="enter_city_hint">Enter city name</string>
+    <string name="please_enter_city">Please enter a city name or use location</string>
+    <string name="default_city_name">Tenkamijar</string>
+
+    <!-- Weather info format -->
+    <string name="weather_detail_format">🌍 City: %1$s\n🌡 Temp: %2$.1f°C (Feels like %3$.1f°C)\n💧 Humidity: %4$d%%\n🌬 Wind: %5$.1f m/s\n☁ Condition: %6$s</string>
+    <string name="get_current_location">Get current location</string>
+</resources>
